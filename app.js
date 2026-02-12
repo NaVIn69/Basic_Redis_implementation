@@ -7,9 +7,9 @@ const port = 3000;
 
 // creating new instance of redis db
 export const redis = new Redis({
-    host: "redis-16942.c1.ap-southeast-1-1.ec2.cloud.redislabs.com",
+    host: ,
     port: 16942,
-    password: 'JX2hAzAV3aiupqeotLMrqqQt1jSOKgt3',
+    password: 
 })
 
 redis.on('connect', () => {
@@ -57,4 +57,5 @@ app.get('/order/:id', async (req, res) => {
 
 app.listen(port, () => {
     console.log(`server listening on port ${port}`);
+
 });
